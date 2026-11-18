@@ -7,9 +7,9 @@
 
 
 //tvboxzb
-{"key":"lf_js_lf_live","name":"电视 | 直播[js]","type":3,"api":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/lf_live_min.js","style":{ "type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxzb/refs/heads/master/t%26Slive.txt"},
+//{"key":"lf_js_lf_live","name":"电视 | 直播[js]","type":3,"api":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/lf_live_min.js","style":{ "type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxzb/refs/heads/master/t%26Slive.txt"},
 //本地
-//{"key":"lf_js_lf_live","name":"电视 | 直播[js]","type":3,"api":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/lf_live_min.js","style":{ "type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"./t%26Slive.txt"},
+{"key":"lf_js_lf_live","name":"电视 | 直播[js]","type":3,"api":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/lf_live_min.js","style":{ "type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"./t%26Slive.txt"},
 
 
 {"key":"drpy_js_有声绘本网","name":"少儿 | 有声绘本[js]","type":3,"api":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/drpy2.min.js","changeable":0,"style":{"type":"rect","ratio":1},"ext":"https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/有声绘本网.js"},
@@ -165,6 +165,43 @@
             }
         },
         {
+            "key": "云播",
+            "name": "云播 • APP",
+            "type": 3,
+            "api": "csp_AppYB",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "未来",
+            "name": "未来 • APP",
+            "type": 3,
+            "api": "csp_AppWL",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
+            "key": "下饭",
+            "name": "下饭 • APP",
+            "type": 3,
+            "api": "csp_JuXiaFan",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "快映fox",
+            "name": "快映 • APP",
+            "type": 3,
+            "api": "csp_AppFox",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
+        },
+        {
             "key": "一起影视",
             "name": "一起 • APP",
             "type": 3,
@@ -205,7 +242,7 @@
             "type": 3,
             "api": "csp_App3Q",
             "ext": {
-                "host": "https://45.150.167.18:8000",
+                "host": "https://skykb.com",
                 "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
                 "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
                 "deviceBrand": "vivo",
@@ -284,7 +321,7 @@
                 "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
                 "pkg": "com.asjdhjhd.mgd.p3",
                 "host": "",
-                "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+                "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
                 "version": "3.0.7.0",
                 "decrypt": "1"
             }
@@ -725,6 +762,7 @@
             "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/py/红果短剧.py"
             "genre": "shortdrama"
         },
+
         {
             "key": "七猫短剧",
             "name": "七猫 • 短剧",
@@ -774,10 +812,22 @@
             "genre": "shortdrama"
         },
         {
-            "key": "巨量",
-            "name": "巨量 • 影视",
-            "type": 1,
-            "api": "https://api.juliang.live/api/provide/vod"
+            "key": "看剧",
+            "name": "看剧 • 影视",
+            "type": 3,
+            "api": "csp_KanJuAI"
+        },
+        {
+            "key": "懂片",
+            "name": "懂片 • 影视",
+            "type": 3,
+            "api": "csp_DongPian"
+        },
+        {
+            "key": "星辰影视",
+            "name": "星辰 • 影视",
+            "type": 3,
+            "api": "csp_XingChen"
         },
         {
             "key": "飞娱影视",
@@ -845,27 +895,6 @@
             "filterable": 1
         },
         {
-            "key": "面包影视",
-            "name": "面包 • 影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类url": "https://v.aiwule.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
-                "分类": "电影$20#电视剧$21#动漫$23#综艺$22#短剧$47",
-                "简介": "简介：&&"
-            }
-        },
-        {
-            "key": "剧圈影视",
-            "name": "剧圈 • 影视",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/XYQHiker/剧圈影视.json"
-        },
-
-        {
             "key": "1905",
             "name": "1905 • 影视",
             "type": 3,
@@ -902,6 +931,18 @@
             }
         },
         {
+            "key": "赏月",
+            "name": "赏月 • 动漫",
+            "type": 3,
+            "api": "csp_AnimeTsukimi"
+        },
+        {
+            "key": "稀饭",
+            "name": "稀饭 • 动漫",
+            "type": 3,
+            "api": "csp_AnimeXifan"
+        },
+        {
             "key": "巴士动漫",
             "name": "巴士 • 动漫",
             "type": 3,
@@ -923,7 +964,13 @@
             "key": "荐片",
             "name": "荐片 • 磁力",
             "api": "csp_JianPian",
-            "type": 3
+            "type": 3,
+            "ext": {
+                "site":[
+                    "https://www.whhyn.com",
+                    "https://www.zxfmj.com"
+                ]
+            }
         },
         {
             "key": "New6v",
@@ -958,12 +1005,10 @@
             "key": "电影港",
             "name": "电影港 • 磁力",
             "type": 3,
-            "api": "csp_XYQHiker",
+            "api": "csp_DianYingG",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/XYQHiker/电影港.json"
-            "ext": "./XYQHiker/电影港.json"
+            "filterable": 1
         },
         {
             "key": "阿里云盘",
@@ -1224,6 +1269,7 @@
                 "type": "list"
             }
         },
+
         {
             "key": "堇夏听书",
             "name": "堇夏 • 听书",
@@ -1309,7 +1355,6 @@
             "changeable": 0,
             "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/py/爱听音乐.py"
         },
-
         {
             "key": "哔哩哔哩音乐",
             "name": "哔哩 • 音乐",
