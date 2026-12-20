@@ -3,8 +3,13 @@
 感谢各位作者的无私分享。  
 参考项目  
 https://github.com/qist/tvbox    
-https://github.com/PizazzGY/NewTVBox  
+
+https://github.com/FourDSpace/NewTVBox  
+
+https://www.四次元.com/  
+ 
 https://github.com/jixiejishu/tvboxzb  
+
 
 ************************************************************************    
 ## 接口地址：
@@ -62,15 +67,26 @@ file://TVBoxOSC/本地仓/影视.txt
 
 ************************************************************************    
 ⚙️GitHub加速站  
-https://gh-proxy.com/  
+Github加速站点    
+最常用  
+https://gh-proxy.com/   
 https://github.catvod.com/  
+可能失效  
 https://gh.xxooo.cf/  
-https://gh.llkk.cc/  
+饭太硬  
 https://github.ednovas.xyz/  
-https://gitdl.cn/  
-https://cf.ghproxy.cc/  
 https://ghproxy.net/  
-https://gh.aptv.app/  
-https://gitpr.xmcom.us.kg/  
-https://ghproxy.cn/  
+jsdelivr  
+https://cdn.jsdelivr.net  
+
+
+欧歌导航  
+https://hk.gh-proxy.org/  
+
+源代码内也是使用的  
+https://gh-proxy.com/    
+
+
+加速地址经常变  
+https://ghproxy.link/  
 
