@@ -1107,7 +1107,7 @@
             "key": "世界听书",
             "name": "世界 • 听书",
             "type": 3,
-            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/py/世界听书.py"
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/py/世界听书.py",
             "style": {
                 "type": "list"
             }
